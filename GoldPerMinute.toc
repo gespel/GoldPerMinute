@@ -1,0 +1,11 @@
+## Interface: 120000, 110207, 50503, 38000, 20505, 11508
+## Title: GoldPerMinute
+## Notes: Shows your income in gold per minute
+## Author: Sten (Gespel) Heimbrodt
+## Version: 1.0.0
+## RequiredDeps:
+## X-Curse-Project-ID: 999999
+## SavedVariables:
+## SavedVariablesPerCharacter:
+
+GoldPerMinute.lua
